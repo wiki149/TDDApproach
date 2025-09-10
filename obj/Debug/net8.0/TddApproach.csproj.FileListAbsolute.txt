@@ -1,0 +1,7 @@
+C:\Users\vvg18\OneDrive\Documents\TDDApproach\obj\Debug\net8.0\TddApproach.csproj.AssemblyReference.cache
+C:\Users\vvg18\OneDrive\Documents\TDDApproach\obj\Debug\net8.0\TddApproach.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vvg18\OneDrive\Documents\TDDApproach\obj\Debug\net8.0\TddApproach.AssemblyInfoInputs.cache
+C:\Users\vvg18\OneDrive\Documents\TDDApproach\obj\Debug\net8.0\TddApproach.AssemblyInfo.cs
+C:\Users\vvg18\OneDrive\Documents\TDDApproach\obj\Debug\net8.0\TddApproach.csproj.CoreCompileInputs.cache
+C:\Users\vvg18\OneDrive\Documents\TDDApproach\obj\Debug\net8.0\TddApproach.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\vvg18\OneDrive\Documents\TDDApproach\obj\Debug\net8.0\TddApproach.MvcApplicationPartsAssemblyInfo.cache
